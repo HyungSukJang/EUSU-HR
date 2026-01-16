@@ -1,0 +1,51 @@
+<최초>
+파이썬 다운로드
+Note that Python 3.12.10 cannot be used on Windows 7 or earlier.
+Download Windows installer (64-bit)
+Add python.exe to Path 클릭
+Install now
+
+GitHub 자료 업로드
+https://github.com/
+
+
+<기존 자료가 있는 경우>
+) GitHub에 레포 자체를 삭제하고 싶을 때 (가장 깔끔)
+GitHub에서 해당 레포로 들어감
+상단 Settings 탭
+맨 아래로 스크롤 → Danger Zone
+Delete this repository 클릭
+레포 이름을 입력하고 삭제 확인
+이건 복구 거의 불가라서 “완전히 새로 시작”할 때 제일 깔끔해.
+
+<새로운 자료 업로드>
+New repository
+Repository name: 예) hr-evaluation
+Public / Private 아무거나
+❌ README / .gitignore / license 체크하지 말고
+Create repository
+
+https://github.com/HyungSukJang/EUSU-HR.git
+
+<내 컴퓨터에 Git 설치>
+https://git-scm.com/downloads
+자동으로 Windows용 Git 다운로드 버튼이 보일 거야
+Download for Windows 클릭
+
+대부분은 그냥 Next 누르면 되는데, 아래는 꼭 이렇게:
+
+Select Components
+✔️ Git Bash Here
+✔️ Git from the command line and also from 3rd-party software
+→ ⭐ 이게 제일 중요 (PowerShell에서 git 쓰게 해줌)
+
+Choosing the default editor
+그냥 Use Vim (건드리지 말고 Next)
+
+Adjusting your PATH environment
+✔️ Git from the command line and also from 3rd-party software
+
+(이거 안 고르면 지금 같은 에러 계속 남)
+
+그 외는 전부 Next → Install
+
